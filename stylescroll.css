@@ -1,0 +1,23 @@
+.scrolling-container{
+    width: 100%;
+    background-color: cyan;
+    white-space: nowrap;
+    overflow: hidden;
+
+}
+.scrolling-text{
+    font-size: 22px;
+    color: blue;
+    display: inline-block;
+    animation:scroll 10s linear infinite;
+
+}
+
+@keyframes scroll {
+    from { 
+          transform: translateX(100%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}

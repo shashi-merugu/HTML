@@ -1,0 +1,33 @@
+.one{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    
+}
+.two{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background :linear-gradient( to left, rgb(93, 93, 168),rgb(67, 189, 67),rgb(203, 152, 56));
+}
+.three{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background :radial-gradient(circle, rgb(93, 93, 168)10%,rgb(67, 189, 67)20%,rgb(203, 152, 56));
+}
+.four{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background :repeating-linear-gradient( rgb(93, 93, 168)20%,rgb(67, 189, 67)40%,rgb(203, 152, 56)10%);
+}
+.five{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background :repeating-radial-gradient( rgb(93, 93, 168)10%,rgb(67, 189, 67)20%,rgb(203, 152, 56)40%);
+}
+
+

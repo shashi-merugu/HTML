@@ -1,0 +1,25 @@
+.one{ 
+     width: 100px;
+     height: 100px;
+     background-color: yellow;
+     border: 2px solid black;
+}
+img{
+    width: 100px;
+    height: 100px;
+    background-image:url((.vscode/vecteezy_indian-thali-plate-delicious-assortment-of-authentic-dishes_71459258.jpg));
+    border:2px solid black;
+    background-size:100px;
+}
+.four{
+     width: 100px;
+    height: 100px;
+    background: linear-gradient(rgb(12, 12, 164),hsl(60, 94%, 63%),rgb(14, 95, 14),rgb(183, 15, 15));
+border: 2px solid black;
+}
+.five{
+    width: 100px;
+    height: 100px;
+    background :repeating-radial-gradient( hsla(10, 97%, 47%, 0.986)10%,hwb(63 13% 10%)20%);
+    border: 2px solid black;
+}

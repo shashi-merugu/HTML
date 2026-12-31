@@ -1,0 +1,22 @@
+.one{
+    width: 200px;
+    height: 200px;
+    background-color: greenyellow;
+}
+.two{
+    margin-top: 50px;
+    width: 200px;
+    height: 200px;
+    background-color: lab(39.16% 63.01 -96.41);
+    transition: width 3s ease-in-out;
+}
+.one:hover,.two:hover{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+}
+.two:hover{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+}
